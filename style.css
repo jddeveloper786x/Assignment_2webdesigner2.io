@@ -1,0 +1,116 @@
+
+body{
+    /* background-color: rgb(236, 250, 236); */
+    background-color: rgb(227, 245, 201);
+   font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+h1{
+  font-family: "Sofia", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.professional{
+    
+        text-align: center;
+        margin-top: 20rem;
+        font-size: 50px;
+        
+}
+.principles{
+        text-align: center;
+        margin-top: 1rem;
+        font-size: 25px;
+        
+}
+.checkout{
+    background-color:  black;
+    color: white;
+    height: 33px;
+    width: 130px;
+    border-radius: 5px;
+    margin-left: 54.4rem;
+    border: solid red 2px;
+}
+ 
+.hr1{
+    margin-top: 16rem;
+    width: 94rem;
+    height: 1px;
+    background-color: black;
+}
+.box1{
+    background-color: black;
+    height: 188px;
+    width: 100%;
+    margin-top: 5rem;
+    border-radius: 30px 30px 0px 0px;
+}
+.introduction{
+        color: aliceblue;
+        padding-top: 18px;
+        padding-bottom: 18px;
+        border:  solid rgb(189, 250, 189);
+        text-align: center;
+        border-radius: 40px;
+}
+.p1{
+    color: whitesmoke;
+    text-align: center;
+}
+.box2{
+    background-color: black;
+    height: 188px;
+    width: 100%;
+    margin-top: 5rem;
+    border-radius: 30px 30px 0px 0px;
+}
+
+.fundamentals{
+        color: aliceblue;
+        padding-top: 18px;
+        padding-bottom: 18px;
+        border:  dotted rgb(189, 250, 189);
+        text-align: center;
+        border-radius: 40px;
+}
+.p2{
+    color: whitesmoke;
+   
+    text-align: center;
+}
+.box3{
+    background-color: black;
+    height: 188px;
+    width: 100%;
+    margin-top: 9rem;
+    border-radius: 30px 30px 0px 0px;
+}
+.tools{
+        color: aliceblue;
+        padding-top: 18px;
+        padding-bottom: 18px;
+        border:  dashed rgb(189, 250, 189);
+        text-align: center;
+        border-radius: 40px;
+}
+.p3{
+    color: whitesmoke;
+   
+    text-align: center;
+}
+.hr2{
+    margin-top: 25rem;
+    width: 94rem;
+    height: 1px;
+    background-color: black;
+}
+.peoplesay{
+    text-align: center;
+}
+.brand{
+        text-align: center;
+        margin-top: 5rem;
+}
